@@ -1,1 +1,1 @@
-Wiki is a WIP, but most of the essential information is here. See the side bar to the left for wiki contents.
+Wiki is a WIP, but most of the essential information is here. See the side bar to the right for wiki contents.

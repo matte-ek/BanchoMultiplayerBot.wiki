@@ -26,3 +26,6 @@ At this point you may start creating lobbies, with the "Add new lobby" page to t
 
 # Performance Points
 The bot will function just fine without it, but if you want the bot to provide performance point information for each map, you will need to build [performance-calculator](https://github.com/matte-ek/performance-calculator), and then provide it's binary in the bot folder named `performance-calculator`. After restarting the bot it should automatically be calculating the pp for each map picked. I could possibly released pre-compiled binaries soon.
+
+# Build
+The current newest release of BanchoSharp will not work with the bot currently, instead use [my fork](https://github.com/matte-ek/BanchoSharp/tree/v1.2.0-add-join-time) for now.

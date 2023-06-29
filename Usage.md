@@ -14,9 +14,15 @@ The star rating error margin allows you to pick an SR range the bot will allow, 
 
 The join link is only used for the banner feature (see the Advanced page), and is not required for normal operation. 
 
+### Behaviours
+Lobby behaviours are modules that each have a specific task within managing the lobby, such as AntiAfk, AutoHostRotate etc. If you want to for example disable AntiAfk you can remove that module from the lobby (important note below!). The auto host rotate preset in the create lobby section will enable all relevant behaviours required by default.
+
+Change in behaviours will NOT update until the lobby/bot is restarted. The easiest way to deal with this right now is just hitting the Restart button in the dashboard.
+
+The `FunCommands` behaviour handles gimmick commands such as `!playtime` and `!playstats`, and is not essential for auto host rotate.
+
 ### Extra Notes
-* Lobby behaviours are modules that each have a specific task within managing the lobby, such as AntiAfk, AutoHostRotate etc. If you want to for example disable AntiAfk you can remove that module from the lobby (important note below!). The auto host rotate preset in the create lobby section will enable all relevant behaviours required by default.
-* Change in behaviours will NOT update until the lobby/bot is restarted. The easiest way to deal with this right now is just hitting the Restart button in the dashboard.
+
 * The bot will automatically save the current lobbies (with their channel and queue) when closed by hitting the "Exit" button in the Dashboard. This means that you can for example update the bot, and then restart it without affecting the user experience and minimize downtime. If you for some reason want to restart it without this, remove the lobby_states.json file in the bot directory.
 
 

@@ -1,1 +1,1 @@
-Welcome to the BanchoMultiplayerBot wiki!
+Wiki is a WIP, but most of the essential information is here.

@@ -20,28 +20,5 @@ The id is an number from 0-3, where 0 would be your first lobby and 3 is your 4t
 As for why I am not just converting HTML to SVG, making the process easier, I don't know. I was lazy for a gimmick. The template I am using can be downloaded from [here.](https://cdn.discordapp.com/attachments/848666179019079712/1124046405665824798/sample-banner.svg)
 
 ## StatisticsController
-Enables the `/api/statistics` endpoint, which will return current statistics about the bot in JSON format, see below. This could then be used for example a status page. 
-```
-{
-  "isConnected": true,
-  "totalPlayers": 55,
-  "mapViolations": 176,
-  "hostSkipCount": 5,
-  "messagesReceived": 94191,
-  "messagesSent": 15276,
-  "gamesPlayed": 1051,
-  "gamesAborted": 11,
-  "totalApiRequests": 1292,
-  "totalApiErrors": 2,
-  "lobbies": [
-    {
-      "name": "",
-      "players": 15,
-      "gamesPlayed": 299,
-      "gamesAborted": 4,
-      "mapViolations": 66,
-      "hostSkipCount": 1
-    },
-    ...
-  ]
-}
+Enables the `api/statistics/metrics` endpoint, which returns bot statistics in Prometheus format.
+
